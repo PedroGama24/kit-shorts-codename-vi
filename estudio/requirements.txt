@@ -1,0 +1,7 @@
+pillow
+numpy
+requests
+faster-whisper
+praat-parselmouth
+opencv-python
+yt-dlp

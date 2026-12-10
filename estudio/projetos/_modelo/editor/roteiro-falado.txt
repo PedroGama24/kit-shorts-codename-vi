@@ -1,0 +1,3 @@
+Uma frase por linha. A ÚLTIMA linha é a pergunta final (o voz_clone_short.py gera ela à parte).
+Troque este texto pelo roteiro do short (190–215 palavras para 55–60 s), sempre com "você", nunca "tu".
+Você faria isso?

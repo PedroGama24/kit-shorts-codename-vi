@@ -1,0 +1,11 @@
+tmp/
+edicoes/
+*.mp4
+*.mkv
+*.mov
+*.mp3
+*.wav
+*.ttf
+.env
+*.env
+__pycache__/
